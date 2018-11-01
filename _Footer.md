@@ -1,1 +1,1 @@
-[Back Home](../wiki)
+[Home](../wiki)
