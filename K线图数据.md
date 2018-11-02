@@ -1,12 +1,12 @@
-# 获取K线图数据
+###  K线图数据
 
-* 请求说明：获取K线图数据  
+1. 接口说明：获取K线图数据  
 
-* 请求地址：/api/w/markets/kLine
+2. 请求地址：/api/w/markets/kLine
 
-* 请求类型：POST  
+3. 请求类型：POST  
 
-* 请求参数：
+4. 请求参数：
 
   | 名字| 类型| 是否必输| 描述|
   | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@
   |from	|10位时间戳|必输|开始时间|  
   |to	|10位时间戳|必输|结束时间|  
 
-* 返回值描述：
+5. 返回值描述：
 
   | 名字| 类型| 描述|
   | :--- | :--- | :--- |
@@ -30,13 +30,13 @@
   |v|数组|成交量|
   |nextTime|字符串|下一个K线柱的时间 如果在请求期间无数据 状态码为 no_data|  
 
-* 示例：
+6. 示例：
 
 ```
 # 请求
 POST https://www.bitc3.com/api/w/markets/kLine
-Header:   version：01
-Body:  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
+Header   version：01
+Body  symbol=ETH_BTC&resolution=1440&from=1531238400&to=1532102400
 # 响应
 {
   "s":"ok",
