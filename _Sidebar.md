@@ -1,6 +1,6 @@
-#iquant Quantitative Trading API简介  
+#BITC Quantitative Trading API简介  
 
-Bitc3为用户提供一套简单而又强大的开发工具，目的在于帮助用户快速高效地将Bitc3相关功能融合到自身应用中。本文档的作用在于帮助用户快速了解和上手Bitc3提供的api。 
+BITC为用户提供一套简单而又强大的开发工具，目的在于帮助用户快速高效地将BITC相关功能融合到自身应用中。本文档的作用在于帮助用户快速了解和上手BITC提供的api。 
 
 
 ### HTTP API简介
